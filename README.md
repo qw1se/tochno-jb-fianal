@@ -1,5 +1,5 @@
 # Admin Dashboard
-
+made by Tyulkiev Alen SCA-24B
 A modern React-based admin dashboard for managing an e-commerce platform with user roles, product management, order processing, and analytics.
 
 ## Features
@@ -125,11 +125,10 @@ The application uses a mock API with localStorage. Key endpoints include:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Acknowledgments
+
+
 
 - Built with React and TypeScript
 - Styled with Tailwind CSS
